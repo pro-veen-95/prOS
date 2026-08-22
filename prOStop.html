@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+    <body style="background-image: url(prOStop_bg.jpg); background-repeat: no-repeat; background-size: cover;">
+        
+        <div id="intro" style="background-color: bisque;border: solid; padding: 20px 5px; position: absolute; width: fit-content;">
+            <img src="prOS logo-1.jpg" width="100px"; height="100px">
+            <p>A web OS with added as much as creativity as a nerd could have :)</p>
+        </div>
+        <div style="display: flex; background-color: black; text-align: center; padding: 20px 20px;">
+            <p style="color: white; margin: 0 ; "><b>©prOS</b></p>
+            <p style="border-color: chartreuse; color: aliceblue; margin: 0 auto; text-align: center;">BE CURIOUS :)</p>
+            <p id="timex" style="margin-left: 80%; color:greenyellow; margin:0; "></p>
+            <script>
+                function updateTime() {var currentTime= new Date().toLocaleString();
+                var timeText=document.querySelector("#timex");
+                timeText.innerHTML=currentTime;} setInterval(updateTime,1000);</script>
+            </div>
+    <div><a href="index.html" style="background-color: greenyellow;">BACK</a></div>
+<script src="script.js"></script>
+</body>
+</html>
